@@ -2,7 +2,7 @@
   "site": {
     "name": "피직쇼 이알백 단원 평가",
     "subject": "통합과학1",
-    "base": "https://pabre.github.io/science1-quiz",
+    "base": "https://pabre.github.io/physicshow-quiz",
     "channel": ""
   },
   "parts": [

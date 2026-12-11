@@ -2,8 +2,8 @@
 
 강의 영상을 본 뒤 푸는 확인 문제지입니다. 강의마다 10문항, 100점 만점이고 제출하면 바로 채점과 해설이 나옵니다.
 
-- 사이트: https://pabre.github.io/science1-quiz/
-- 강의별 주소: `https://pabre.github.io/science1-quiz/01/` ~ `/19/` (전체 목록은 `링크목록.md`)
+- 사이트: https://pabre.github.io/physicshow-quiz/
+- 강의별 주소: `https://pabre.github.io/physicshow-quiz/01/` ~ `/19/` (전체 목록은 `링크목록.md`)
 
 ## 고치는 방법
 
