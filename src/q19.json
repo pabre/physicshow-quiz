@@ -1,0 +1,211 @@
+{
+  "minutes": 15,
+  "questions": [
+    {
+      "level": "하", "points": 8,
+      "stem": "유전자에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "bogi": [
+        "유전자는 DNA 가운데 유전정보가 담긴 특정 부분이다.",
+        "유전자의 정보로 단백질이 만들어지고, 그 단백질이 일을 하여 형질이 나타난다.",
+        "동물의 털 색에 관여하는 유전자 안에는 색소를 만드는 효소가 들어 있다."
+      ],
+      "choices": ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      "answer": 3,
+      "explain": "유전자 하나에는 특정한 단백질을 만드는 데 필요한 정보가 들어 있다. 순서는 유전자 → 단백질 → 형질이다. 유전자의 정보로 단백질이 만들어지고, 그 단백질이 일을 해서 형질이 나타난다.",
+      "notes": [
+        {"k": "ㄱ", "ok": true, "t": "염색체의 유전물질은 DNA이고, 긴 DNA 가운데 유전정보가 담긴 특정 부분이 유전자이다."},
+        {"k": "ㄴ", "ok": true, "t": "털 색도 유전자대로 효소(단백질)가 만들어지고, 그 효소가 색소를 만들어서 나타난다."},
+        {"k": "ㄷ", "ok": false, "t": "유전자에 들어 있는 것은 효소(단백질) 자체가 아니라, 효소를 만드는 방법(정보)이다. 요리책 안에 음식이 들어 있지 않은 것과 같다."}
+      ],
+      "key": "유전자 → 단백질 → 형질 · 유전자에 들어 있는 것은 단백질이 아니라 단백질을 만드는 정보",
+      "scene": {"t": "1:16", "name": "유전자에는 무엇이 적혀 있나"}
+    },
+    {
+      "level": "하", "points": 8,
+      "stem": "핵이 있는 세포에서 일어나는 유전정보의 흐름에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "전사로 만들어진 RNA는 핵 밖으로 나가 세포질의 라이보솜으로 간다.",
+        "유전정보는 RNA에서 DNA로, DNA에서 단백질로 흐른다.",
+        "RNA의 정보로 단백질을 만드는 과정을 전사라고 한다.",
+        "전사는 세포질에서, 번역은 핵 안에서 일어난다.",
+        "전사가 일어나면 DNA는 핵 밖으로 나가고, RNA는 핵 안에 남는다."
+      ],
+      "answer": 1,
+      "explain": "유전정보는 DNA에서 RNA로(전사), RNA에서 단백질로(번역) 흐른다. 핵이 있는 세포에서 전사는 핵 안에서, 번역은 세포질의 라이보솜에서 일어난다. 그래서 전사로 만들어진 RNA가 핵 밖으로 나가 라이보솜으로 간다.",
+      "notes": [
+        {"k": "①", "ok": true, "t": "DNA는 핵 안에 그대로 남고, 필요한 유전자 부분을 옮겨 적은 RNA가 핵 밖으로 나간다."},
+        {"k": "②", "ok": false, "t": "DNA → RNA → 단백질 순서이다. 가운데가 RNA이다."},
+        {"k": "③", "ok": false, "t": "RNA가 만들어지면 전사, 단백질이 만들어지면 번역이다. RNA의 정보로 단백질을 만드는 과정은 번역이다."},
+        {"k": "④", "ok": false, "t": "장소가 뒤바뀌었다. 전사는 핵 안에서, 번역은 세포질의 라이보솜에서 일어난다."},
+        {"k": "⑤", "ok": false, "t": "핵 밖으로 나가는 것은 RNA이다. DNA는 핵 안에 남는다."}
+      ],
+      "key": "RNA가 만들어지면 전사(핵 안), 단백질이 만들어지면 번역(세포질의 라이보솜)",
+      "scene": {"t": "2:41", "name": "전사와 번역"}
+    },
+    {
+      "level": "중", "points": 10,
+      "stem": "다음은 어떤 유전자의 DNA 두 가닥 가운데 전사된 가닥의 염기서열을 왼쪽부터 순서대로 나타낸 것이다.",
+      "passage": "<p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span></p>",
+      "ask": "이 가닥에서 전사로 만들어진 RNA의 염기서열을 같은 자리끼리 맞추어 왼쪽부터 순서대로 나타낸 것으로 옳은 것은?",
+      "choices": [
+        "A C G T T A G C A",
+        "A C G U U A G C A",
+        "T G C A A T C G T",
+        "T G C U U T C G T",
+        "U G C A A U C G U"
+      ],
+      "answer": 5,
+      "explain": "전사된 가닥에서 출발하므로 짝으로 바꾼다. A에는 U, T에는 A, G에는 C, C에는 G이다. 왼쪽부터 세 글자씩 바꾸면 ACG → UGC, TTA → AAU, GCA → CGU이므로 RNA는 UGCAAUCGU이다.",
+      "notes": [
+        {"k": "①", "ok": false, "t": "전사는 똑같은 글자로 베끼는 것이 아니라, 짝이 되는 글자로 옮겨 적는 것이다. RNA에는 T도 없다."},
+        {"k": "②", "ok": false, "t": "T만 U로 바꾸는 것은 전사되지 않은 반대쪽 가닥에서 출발할 때의 방법이다. 전사된 가닥이라고 했으므로 짝으로 바꾼다."},
+        {"k": "③", "ok": false, "t": "DNA끼리의 짝으로 바꾸었다. RNA에는 T가 없으므로 A의 짝은 U이다."},
+        {"k": "④", "ok": false, "t": "A의 짝을 T로, T의 짝을 U로 잘못 썼다. A에는 U, T에는 A이다."},
+        {"k": "⑤", "ok": true, "t": "반대쪽 가닥 TGCAATCGT에서 T만 U로 바꾸어 검산해도 같은 RNA가 나온다."}
+      ],
+      "key": "전사된 가닥에서는 짝으로(A에는 U, T에는 A, G에는 C, C에는 G), 반대쪽 가닥에서는 T만 U로",
+      "scene": {"t": "4:35", "name": "전사: 짝으로 옮겨 적는다"}
+    },
+    {
+      "level": "상", "points": 12,
+      "stem": "다음은 어떤 유전자의 DNA 두 가닥(Ⅰ, Ⅱ)과 이 유전자에서 전사된 RNA의 염기서열을 같은 자리끼리 맞추어 나타낸 것이다.",
+      "passage": "<p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">DNA 가닥 Ⅰ</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span></p><p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">DNA 가닥 Ⅱ</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span></p><p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">RNA</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">U</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">U</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">U</span></p>",
+      "ask": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "bogi": [
+        "전사에 이용된 가닥은 Ⅱ이다.",
+        "Ⅱ의 염기서열에서 T만 U로 바꾸면 RNA의 염기서열과 같다.",
+        "Ⅱ가 전사되었다면, 이 RNA와 염기서열이 다른 RNA가 만들어졌을 것이다."
+      ],
+      "choices": ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      "answer": 4,
+      "explain": "RNA와 짝이 맞는 가닥이 전사된 가닥이다. 첫째 칸에서 RNA가 A이고 A의 짝은 T인데, Ⅰ이 T이고 Ⅱ가 A이므로 전사된 가닥은 Ⅰ이다. 어떤 염기도 자기 자신과는 짝이 아니므로, RNA와 글자가 같은 Ⅱ는 전사된 가닥이 아니다.",
+      "notes": [
+        {"k": "ㄱ", "ok": false, "t": "RNA와 닮은 쪽이나 가까이 그려진 쪽이 아니라, 짝이 맞는 쪽이 전사된 가닥이다. 전사에 이용된 가닥은 Ⅰ이다."},
+        {"k": "ㄴ", "ok": true, "t": "RNA는 전사되지 않은 반대쪽 가닥과 글자가 같고, T 자리만 U이다. 짝의 짝은 자기 자신이기 때문이다."},
+        {"k": "ㄷ", "ok": true, "t": "Ⅱ가 전사되었다면 RNA는 UGACCUAGA가 된다. 어느 가닥이 전사되느냐에 따라 전혀 다른 RNA, 전혀 다른 단백질이 된다."}
+      ],
+      "key": "RNA와 짝이 맞는 가닥이 전사된 가닥 · 위냐 아래냐가 아니라 짝을 본다",
+      "scene": {"t": "7:57", "name": "어느 가닥이 전사됐나"}
+    },
+    {
+      "level": "하", "points": 8,
+      "stem": "3염기조합과 코돈에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "코돈 하나는 아미노산 하나를 지정한다.",
+        "DNA에서 아미노산 하나를 정하는 연속된 염기 세 개를 코돈이라고 한다.",
+        "3염기조합이 TCA이면, 이것이 전사된 코돈은 UCA이다.",
+        "염기를 두 개씩 묶어도 약 20종류의 아미노산을 모두 정할 수 있다.",
+        "RNA의 연속된 염기 세 개는 단백질 하나를 지정한다."
+      ],
+      "answer": 1,
+      "explain": "DNA에서 아미노산 하나를 정하는 연속된 염기 세 개가 3염기조합이고, 이것이 전사된 RNA의 염기 세 개가 코돈이다. 코돈 하나가 아미노산 하나를 지정한다.",
+      "notes": [
+        {"k": "①", "ok": true, "t": "염기 세 개가 코돈 한 개, 아미노산 한 개이다."},
+        {"k": "②", "ok": false, "t": "DNA에 있으면 3염기조합, RNA에 있으면 코돈이다."},
+        {"k": "③", "ok": false, "t": "3염기조합과 코돈은 같은 글자가 아니라 짝이다. TCA가 전사되면 AGU가 된다."},
+        {"k": "④", "ok": false, "t": "염기는 네 종류이므로 두 개씩 묶으면 4 × 4 = 16가지뿐이라 모자란다. 세 개씩 묶어야 4 × 4 × 4 = 64가지가 되어 약 20종류를 넉넉히 정할 수 있다."},
+        {"k": "⑤", "ok": false, "t": "코돈이 지정하는 것은 단백질이 아니라 아미노산 하나이다. 단백질은 아미노산이 많이 이어진 것이다."}
+      ],
+      "key": "DNA에 있으면 3염기조합, RNA에 있으면 코돈 · 코돈 하나가 아미노산 하나",
+      "scene": {"t": "10:36", "name": "세 글자가 아미노산 하나"}
+    },
+    {
+      "level": "중", "points": 10,
+      "stem": "어떤 유전자의 DNA 두 가닥 가운데 전사된 가닥은 염기 21개로 이루어져 있고, 그 가운데 아데닌(A)이 6개, 타이민(T)이 4개이다. 이 가닥 전체가 전사되어 만들어진 RNA에 들어 있는 유라실(U)의 수와, 이 RNA의 정보로 이어지는 아미노산의 수를 옳게 짝 지은 것은? (단, RNA의 염기는 처음부터 세 개씩 차례로 코돈이 되고, 모든 코돈은 아미노산을 하나씩 지정한다.)",
+      "choiceHead": ["유라실(U)의 수", "아미노산의 수"],
+      "choices": [["4개", "7개"], ["6개", "7개"], ["4개", "14개"], ["6개", "14개"], ["6개", "21개"]],
+      "answer": 2,
+      "explain": "개수는 짝을 맞춰서 센다. 전사된 가닥의 A 자리마다 RNA에는 U가 오므로 U는 6개이다. RNA의 염기는 전사된 가닥과 같은 21개이고, 세 개씩 끊으면 코돈이 21 ÷ 3 = 7개이므로 아미노산은 7개이다.",
+      "notes": [
+        {"k": "①", "ok": false, "t": "4개는 전사된 가닥의 T의 수이다. T 자리에는 RNA의 A가 온다. U가 오는 곳은 A 자리이다."},
+        {"k": "②", "ok": true, "t": "U는 전사된 가닥의 A의 수와 같은 6개, 아미노산은 21 ÷ 3 = 7개이다."},
+        {"k": "③", "ok": false, "t": "U의 수도 틀렸고, 14개는 DNA 두 가닥의 염기 42개를 3으로 나눈 값이다."},
+        {"k": "④", "ok": false, "t": "DNA는 두 가닥이지만 전사되는 것은 한 가닥뿐이다. 세는 것은 언제나 한 가닥이다."},
+        {"k": "⑤", "ok": false, "t": "염기 한 개가 아니라 세 개가 아미노산 하나를 정한다."}
+      ],
+      "key": "세는 것은 언제나 한 가닥 · 염기 세 개가 코돈 한 개, 아미노산 한 개 · 개수는 짝을 맞춰서 센다",
+      "scene": {"t": "10:36", "name": "세 글자가 아미노산 하나"}
+    },
+    {
+      "level": "중", "points": 10,
+      "stem": "번역에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "bogi": [
+        "라이보솜이 RNA의 코돈 순서대로 아미노산을 하나씩 이어 붙인다.",
+        "핵이 있는 세포에서 번역은 핵 안에서 일어난다.",
+        "코돈이 지정하는 아미노산을 표에서 찾을 때에는 DNA의 3염기조합이 아니라 RNA의 코돈으로 찾는다."
+      ],
+      "choices": ["ㄱ", "ㄴ", "ㄷ", "ㄱ, ㄴ", "ㄱ, ㄷ"],
+      "answer": 5,
+      "explain": "번역은 RNA의 정보로 단백질을 만드는 과정이다. 핵에서 나온 RNA가 세포질의 라이보솜과 결합하고, 라이보솜이 코돈 순서대로 아미노산을 하나씩 이어 붙인다.",
+      "notes": [
+        {"k": "ㄱ", "ok": true, "t": "아미노산을 순서대로 이으면 단백질이 된다. 순서가 바뀌면 다른 단백질이다."},
+        {"k": "ㄴ", "ok": false, "t": "번역은 핵 안이 아니라 세포질의 라이보솜에서 일어난다. 핵 안에서 일어나는 것은 전사이다."},
+        {"k": "ㄷ", "ok": true, "t": "글자에 T가 보이면 아직 DNA라는 뜻이다. 먼저 RNA로 바꾸고 나서 표를 본다."}
+      ],
+      "key": "번역은 세포질의 라이보솜에서 일어난다 · 표는 RNA의 코돈으로 찾는다",
+      "scene": {"t": "13:20", "name": "번역: 라이보솜에서 잇는다"}
+    },
+    {
+      "level": "상", "points": 12,
+      "stem": "다음은 어떤 유전자의 DNA 두 가닥(Ⅰ, Ⅱ)의 일부와 이 유전자에서 전사된 RNA, 번역된 단백질을 같은 자리끼리 맞추어 나타낸 것이고, 표는 코돈이 지정하는 아미노산의 일부이다. ㉠과 ㉡은 각각 염기 3개로 이루어진 염기서열이고, ⓐ~ⓓ는 서로 다른 아미노산이다.",
+      "passage": "<p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">DNA 가닥 Ⅰ</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span></p><p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">DNA 가닥 Ⅱ</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:3.9em;text-align:center;box-sizing:border-box;border:1px solid #111;line-height:1.35\">㉠</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">T</span></p><p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">RNA</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">U</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">A</span><span style=\"display:inline-block;width:1.3em;text-align:center\">U</span><span style=\"display:inline-block;width:3.9em;text-align:center;box-sizing:border-box;border:1px solid #111;line-height:1.35\">㉡</span></p><p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">단백질</span><span style=\"display:inline-block;width:3.9em;text-align:center;box-sizing:border-box;border:1px solid #111;line-height:1.35\">ⓐ</span><span style=\"display:inline-block;width:3.9em;text-align:center;box-sizing:border-box;border:1px solid #111;line-height:1.35\">ⓑ</span><span style=\"display:inline-block;width:3.9em;text-align:center;box-sizing:border-box;border:1px solid #111;line-height:1.35\">(가)</span></p>",
+      "table": {"head": ["코돈", "아미노산", "코돈", "아미노산"], "rows": [["AGU", "ⓐ", "CCU", "ⓒ"], ["CAU", "ⓑ", "GGA", "ⓓ"]]},
+      "ask": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 표에 제시된 코돈 이외의 코돈은 고려하지 않는다.)",
+      "bogi": [
+        "전사에 사용된 가닥은 Ⅱ이다.",
+        "㉠의 염기서열은 GUA이다.",
+        "(가)는 ⓓ이다."
+      ],
+      "choices": ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      "answer": 3,
+      "explain": "첫째, 가닥부터 정한다. 첫째 칸에서 RNA가 A이고 A의 짝은 T인데, Ⅰ이 A이고 Ⅱ가 T이므로 전사된 가닥은 Ⅱ이다. 둘째, 칸을 채운다. ㉠은 DNA 칸이므로 Ⅰ의 CAT와 짝인 GTA이고, ㉡은 RNA 칸이므로 Ⅱ의 CCT와 짝인 GGA이다. 셋째, 세 개씩 끊는다. RNA는 AGU, CAU, GGA이고, 표에서 GGA가 지정하는 아미노산은 ⓓ이다.",
+      "notes": [
+        {"k": "ㄱ", "ok": true, "t": "RNA와 글자가 닮은 Ⅰ이 아니라, 짝이 맞는 Ⅱ가 전사된 가닥이다. 셋째 칸으로 검산하면 RNA가 U이고 U의 짝은 A인데, Ⅱ가 A이다."},
+        {"k": "ㄴ", "ok": false, "t": "㉠은 DNA 칸이다. DNA 칸에는 U를 쓰지 않으므로 GUA가 아니라 GTA이다."},
+        {"k": "ㄷ", "ok": true, "t": "㉡은 GGA이고, 표에서 GGA는 ⓓ이다. Ⅱ의 CCT에서 T만 U로 바꾼 CCU로 표를 찾으면 ⓒ가 나오지만, 전사된 가닥에서는 짝으로 바꾸어 RNA의 코돈을 구한 뒤에 표를 찾아야 한다."}
+      ],
+      "key": "가닥부터 정한다 → 칸을 채운다 → 세 개씩 끊는다 · DNA 칸에는 U를, RNA 칸에는 T를 쓰지 않는다",
+      "scene": {"t": "16:31", "name": "실전 문제 1"}
+    },
+    {
+      "level": "상", "points": 12,
+      "stem": "다음은 어떤 유전자의 DNA 두 가닥(Ⅰ, Ⅱ)과 이 유전자에서 전사된 RNA의 염기서열을 같은 자리끼리 맞추어 나타낸 것이다. ㉠~㉢은 아데닌(A), 타이민(T), 유라실(U)을 순서 없이 나타낸 것이다.",
+      "passage": "<p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">DNA 가닥 Ⅰ</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉠</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉢</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉠</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉠</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉢</span></p><p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">DNA 가닥 Ⅱ</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉢</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉠</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉢</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉢</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉠</span></p><p style=\"text-align:center;white-space:nowrap\"><span style=\"display:inline-block;width:6.6em;text-align:left\">RNA</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉢</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉡</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉢</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉢</span><span style=\"display:inline-block;width:1.3em;text-align:center\">C</span><span style=\"display:inline-block;width:1.3em;text-align:center\">G</span><span style=\"display:inline-block;width:1.3em;text-align:center\">㉡</span></p>",
+      "ask": "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "bogi": [
+        "㉢은 타이민(T)이다.",
+        "RNA 합성에 사용된 DNA 가닥은 Ⅰ이다.",
+        "RNA에서 유라실(U)의 수는 Ⅰ에서 타이민(T)의 수와 같다."
+      ],
+      "choices": ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      "answer": 2,
+      "explain": "DNA에는 U가 없고, RNA에는 T가 없다. ㉡은 RNA에만 나오므로 유라실(U), ㉠은 DNA에만 나오므로 타이민(T), ㉢은 양쪽에 다 나오므로 아데닌(A)이다. 글자로 바꾸면 Ⅰ은 TAGCTTGCA, Ⅱ는 ATCGAACGT, RNA는 AUCGAACGU이다.",
+      "notes": [
+        {"k": "ㄱ", "ok": false, "t": "㉢은 DNA와 RNA에 모두 나오므로 아데닌(A)이다. 타이민(T)은 DNA에만 나오는 ㉠이다."},
+        {"k": "ㄴ", "ok": true, "t": "셋째 칸에서 RNA가 C이고 C의 짝은 G인데, Ⅰ이 G이다. 아홉 칸 모두 Ⅰ과 짝이 맞는다. RNA와 닮은 Ⅱ가 아니다."},
+        {"k": "ㄷ", "ok": false, "t": "RNA의 U는 전사된 가닥 Ⅰ의 A 자리마다 온다. RNA의 U는 2개로 Ⅰ의 A의 수(2개)와 같고, Ⅰ의 T는 3개이다."}
+      ],
+      "key": "DNA 칸에는 U를 쓰지 않고, RNA 칸에는 T를 쓰지 않는다 · RNA와 짝이 맞는 가닥이 전사된 가닥",
+      "scene": {"t": "18:29", "name": "실전 문제 2"}
+    },
+    {
+      "level": "중", "points": 10,
+      "stem": "사람의 유전자 하나를 세균에 넣어 주었더니, 세균이 아미노산 30개가 이어진 사람의 단백질 P를 만들어 냈다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?",
+      "bogi": [
+        "세균에 넣어 준 유전자 안에는 단백질 P가 들어 있다.",
+        "세균도 사람처럼 RNA의 염기를 세 개씩 끊어 읽어 아미노산을 잇는다.",
+        "P의 아미노산 30개를 지정하는 RNA의 염기는 90개이다."
+      ],
+      "choices": ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"],
+      "answer": 4,
+      "explain": "세균도 사람도 DNA를 RNA로 옮겨 적고, 세 글자씩 끊어 읽어서 아미노산을 잇는다. 읽는 방식이 같으므로, 사람의 유전자를 넣어 주면 세균도 그 정보대로 사람의 단백질을 만든다.",
+      "notes": [
+        {"k": "ㄱ", "ok": false, "t": "유전자에 들어 있는 것은 단백질 자체가 아니라, 단백질을 만드는 정보이다."},
+        {"k": "ㄴ", "ok": true, "t": "유전정보를 읽는 방식이 같기 때문에, 세균이 사람의 유전자로 사람의 단백질을 만들 수 있다."},
+        {"k": "ㄷ", "ok": true, "t": "코돈 하나(염기 세 개)가 아미노산 하나를 지정한다. 아미노산 30개를 지정하려면 염기가 30 × 3 = 90개 있어야 한다."}
+      ],
+      "key": "DNA의 세 글자가 아미노산 하나를 정한다 · 세균도 사람도 읽는 방식이 같다",
+      "scene": {"t": "21:28", "name": "마무리"}
+    }
+  ]
+}
